@@ -1,0 +1,33 @@
+# Credentials and secrets
+.ssh/
+.gnupg/
+.env
+.env.*
+*.pem
+*.key
+.git-credentials
+.netrc
+
+# Shell and application history
+.bash_history
+.zsh_history
+.python_history
+.lesshst
+.viminfo
+
+# Caches and installed packages
+.cache/
+.npm/
+elpa/
+eln-cache/
+auto-save-list/
+node_modules/
+
+# Emacs temporary and backup files
+*~
+\#*\#
+.\#*
+
+# Operating system files
+.DS_Store
+Thumbs.db
