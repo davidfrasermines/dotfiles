@@ -115,3 +115,7 @@ if ! shopt -oq posix; then
     . /etc/bash_completion
   fi
 fi
+
+# David Custom Aliases
+alias home='cd /mnt/c/Users/yeeha/Documents/'
+export LS_COLORS="$LS_COLORS:ow=01;34:tw=01;34:st=01;34"
